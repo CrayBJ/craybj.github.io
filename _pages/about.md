@@ -60,7 +60,6 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 + 2019-2020/2014-2015, Research Assistant, Hong Kong Baptist University, supervised by [Prof. Xiaowen Chu](https://sites.google.com/view/chuxiaowen)
 
 # Awards
-+ 2025, HW Talent Funding Awardee
 + 2025, EuroSys 2025, Best Paper Award
 + 2020, IEEE GreenCom 2020, Best Paper Award
 + 2020, RPg Performance Award Scheme, Hong Kong Baptist University \[[link](https://www.comp.hkbu.edu.hk/v1/?pid=48)\]
