@@ -75,7 +75,7 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 + International Conference on Learning Representations (ICLR)
 
 ## Conference Organizer
-+ [IEEE International Conference on Metaverse Computing, Networking, and Applications (MetaCom)](https://ieee-metacom.org/tech-committee.html), Track Chair, Metaverse Computing, Architectures, and Applications
++ [IEEE International Conference on Metaverse Computing, Networking, and Applications (MetaCom)](https://ieee-metacom.org/tech-committee.html), Track Chair
 + [IEEE/ACM International Symposium on Quality of Service (IWQoS)](https://iwqos2024.ieee-iwqos.org/committees/organizing-committee), Web Chair
 
 ## Conference Reviewer / Program Committee
@@ -90,7 +90,7 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 + IEEE/ACM International Symposium on Quality of Service (IWQoS)
 + International Conference on Learning Representations (ICLR)
 + International Conference on Machine Learning (ICML)
-+ Conference on Neural Information Processing Systems (NeurIPS, Datasets & Benchmarks Track)
++ Neural Information Processing Systems (NeurIPS)
 
 ## Journal Reviewer
 + IEEE Transactions on Computers (TC)
@@ -105,6 +105,9 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 + IEEE Robotics and Automation Letters (RA-L)
 + IEEE Network
 + ACM Computing Surveys (CSUR)
++ Future Generation Computer Systems (FGCS)
++ Expert Systems With Applications (ESWA)
++ Journal of System Architecture (JSA)
 
 <div class="visitor-stats" aria-label="Visitor statistics">
   <div class="visitor-stats__counter">
