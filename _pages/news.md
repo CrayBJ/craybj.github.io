@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 # News
++ \[Dec 2026\] The paper "ThunderFlow: Precision-Aligned Quantized Rollouts for Efficient Flow Model Reinforcement Learning" has been accepted by AAAI 2027.
 + \[Sept 2026\] The paper "Route-Consistent Adaptation for Stable Quantization of Mixture-of-Experts Models with Theoretical Guarantees" has been accepted by NeurIPS 2026.
 + \[Sept 2026\] The paper "Dissecting the NVIDIA Hopper Architecture through Microbenchmarking and Multiple Level Analysis" has been accepted by ACM Transactions on Computer Systems (TOCS).
 + \[Aug 2026\] The paper "Laplacian Frequency Hierarchies for Efficient 3D Gaussian Splatting Training" has been accepted by Pacific Graphics (PG) 2026. Congratulations to Dr. Yang Yixiong and Sisheng Zhang.
