@@ -71,21 +71,26 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 
 # Professional Activities
 
-## Area Chair
-+ International Conference on Learning Representations (ICLR), 2027
+## Area Chair / Senior Program Committee
++ International Conference on Learning Representations (ICLR)
 
 ## Conference Organizer
-+ [IEEE MetaCom 2025](https://ieee-metacom.org/tech-committee.html), Track Chair, Metaverse Computing, Architectures, and Applications
-+ [IWQoS 2024](https://iwqos2024.ieee-iwqos.org/committees/organizing-committee), Web Chair
++ [IEEE International Conference on Metaverse Computing, Networking, and Applications (MetaCom)](https://ieee-metacom.org/tech-committee.html), Track Chair, Metaverse Computing, Architectures, and Applications
++ [IEEE/ACM International Symposium on Quality of Service (IWQoS)](https://iwqos2024.ieee-iwqos.org/committees/organizing-committee), Web Chair
 
 ## Conference Reviewer / Program Committee
-+ 2027: AAAI (6), ICML
-+ 2026: ACMMM (6), CVPR (1), ICLR (1), AAAI (4), ICDCS (4)
-+ 2025: ICDCS (8), NeurIPS D&B (3), ICCV (2), ACMMM (3), CVPR (3), WACV (2), AAAI (4), ICME (3), ACL (2)
-+ 2024: ECCV (3), CVPR (2), AAAI (2), IWQoS (5)
-+ 2023: AAAI (3), WACV (1), HiPC, BigCom (5)
-+ 2022: GreenCom, HPCC, HiPC (3)
-+ 2021: HPCC (6), HiPC (4), ICPADS (2), ICRA (1)
++ AAAI Conference on Artificial Intelligence (AAAI)
++ ACM International Conference on Multimedia (ACM Multimedia / ACMMM)
++ Annual Meeting of the Association for Computational Linguistics (ACL)
++ European Conference on Computer Vision (ECCV)
++ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
++ IEEE International Conference on Distributed Computing Systems (ICDCS)
++ IEEE/CVF International Conference on Computer Vision (ICCV)
++ IEEE International Conference on Multimedia and Expo (ICME)
++ IEEE/ACM International Symposium on Quality of Service (IWQoS)
++ International Conference on Learning Representations (ICLR)
++ International Conference on Machine Learning (ICML)
++ Conference on Neural Information Processing Systems (NeurIPS, Datasets & Benchmarks Track)
 
 ## Journal Reviewer
 + IEEE Transactions on Computers (TC)
@@ -95,18 +100,11 @@ I am **Qiang Wang** (王强), an Associate Professor at Department of Computer S
 + IEEE Transactions on Sustainable Computing (TSUSC)
 + IEEE Transactions on Big Data (TBD)
 + IEEE/ACM Transactions on Networking (ToN)
-+ ACM Transactions on Design Automation of Electronic Systems (TODAES)
 + IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
 + IEEE Transactions on Dependable and Secure Computing (TDSC)
 + IEEE Robotics and Automation Letters (RA-L)
 + IEEE Network
-+ IEEE Pervasive Computing (PC)
-+ IEEE Access
 + ACM Computing Surveys (CSUR)
-+ Computer Vision and Image Understanding (CVIU)
-+ Future Generation Computer Systems (FGCS)
-+ Expert Systems With Applications (ESWA)
-+ Journal of System Architecture (JSA)
 
 <div class="visitor-stats" aria-label="Visitor statistics">
   <div class="visitor-stats__counter">
