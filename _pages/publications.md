@@ -11,6 +11,7 @@ author_profile: true
 
 
 ## Conference
++ [C62] Zhiqiang Tan, Maoxin Wang, Wenxiang Lin, Sijie Wang, **Qiang Wang**, **Shaohuai Shi**, Bo Li, "PlaceMoE: Accelerating MoE Training through Expert Placement and Replica Coordination", IEEE International Conference on Computer Communications (INFOCOM), Honolulu, HI, USA, May 24-27, 2027.
 + [C61] Xinrui Yang, LuHan Zhang, Sijie Wang, Minghui Tao, **Qiang Wang**, Shaohuai Shi, "ThunderFlow: Precision-Aligned Quantized Rollouts for Efficient Flow Model Reinforcement Learning", AAAI Conference on Artificial Intelligence (AAAI), 2027.
 + [C60] Longteng Zhang, Sen Wu, **Qiang Wang**, Shaohuai Shi, Xiaowen Chu, "Route-Consistent Adaptation for Stable Quantization of Mixture-of-Experts Models with Theoretical Guarantees", Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
 + [C59] Yixiong Yang, Sisheng Zhang, Qingsong Yan, Shaohuai Shi, **Qiang Wang**, "Laplacian Frequency Hierarchies for Efficient 3D Gaussian Splatting Training", Pacific Graphics (PG), 2026.
